@@ -2,3 +2,7 @@ fastapi
 uvicorn[standard]
 httpx
 beautifulsoup4
+
+# Sécurité supply-chain : plancher starlette (tiré par fastapi) — corrige avis OSV.
+# cf. homelab/docs/securite-supply-chain.md (B1). fastapi exige starlette>=0.46.0.
+starlette>=1.3.1
